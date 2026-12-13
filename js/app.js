@@ -342,6 +342,7 @@
       '<div class="card"><h1>About</h1>' +
       '<p>My Gramify is a free English grammar reference and self-test tool. No ads, no subscription.</p>' +
       '<p class="muted">Read a chapter, then test yourself on it.</p>' +
+      '<p>Help keep My Gramify running. Your donation supports hosting and ongoing maintenance. <a href="https://www.linkcore.xyz/make-a-donation" target="_blank" rel="noopener noreferrer">Make a donation</a>.</p>' +
       '<div class="theme-row">' +
       THEMES.map((th) => '<button type="button" class="theme-swatch" data-set-theme="' + th.id + '" style="background:' + th.swatch + '" title="' + th.label + '"></button>').join("") +
       "</div>" +
